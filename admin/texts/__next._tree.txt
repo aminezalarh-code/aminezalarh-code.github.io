@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/06p-qkgmzouiy.css","style"]
+:HL["/_next/static/chunks/0ll08c914o_n4.css","style"]
 :HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"texts","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"admin","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"_IGBkkJSNFomxtCDLL50u","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"A9ythlfD100n_ZVWeCecu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
